@@ -157,7 +157,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Shiva Shanmukh**
 
 - GitHub: [@ShivaShanmukh](https://github.com/ShivaShanmukh)
-- Project Link: [https://github.com/ShivaShanmukh/Project-PET](https://github.com/ShivaShanmukh/Project-PET)
+- Project Link:https://github.com/ShivaShanmukh/Operation-PET.git
 
 ## 🙏 Acknowledgments
 
